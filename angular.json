@@ -58,6 +58,10 @@
               "includePaths": ["node_modules"]
             },
             "server": "src/main.server.ts",
+            "outputPath": {
+              "base": "dist/my-portfolio",
+              "browser": "browser"
+            },
             "outputMode": "static"
           },
           "configurations": {
