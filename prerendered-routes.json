@@ -1,0 +1,12 @@
+{
+  "routes": {
+    "/ahmed-darwish-portfolio": {},
+    "/ahmed-darwish-portfolio/about": {},
+    "/ahmed-darwish-portfolio/contacts": {},
+    "/ahmed-darwish-portfolio/experience": {},
+    "/ahmed-darwish-portfolio/military": {},
+    "/ahmed-darwish-portfolio/projects": {},
+    "/ahmed-darwish-portfolio/resume": {},
+    "/ahmed-darwish-portfolio/skills": {}
+  }
+}
