@@ -1,0 +1,104 @@
+<section class="space-y-10">
+
+    <!-- Soft background highlight -->
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="mx-6 mt-6 h-64 rounded-3xl bg-linear-to-r from-primary-100/60 via-white to-transparent dark:from-primary-900/40 dark:via-gray-900 dark:to-transparent blur-3xl opacity-70"></div>
+    </div> 
+
+    <!-- Title -->
+    <div class="flex justify-center items-center pb-4">
+      <div class="inline-flex items-center gap-3 px-5 py-2 rounded-full     bg-white/80 dark:bg-gray-900/80     border border-primary-200/60 dark:border-primary-700/60    shadow-sm shadow-primary-500/10   backdrop-blur-md">
+        <span class="h-2 w-2 rounded-full bg-primary-500 animate-pulse"></span>
+        <h2 class="sm:text-3xl md:text-4xl font-bold px-2 tracking-tight text-gray-900 dark:text-gray-100 transition-colors duration-300">
+          Skills & Tools
+        </h2>
+      </div>
+    </div>
+
+  <!-- Stats -->
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+    <div *ngFor="let stat of stats" 
+         class="bg-white dark:bg-gray-900 rounded-2xl p-6 text-center 
+                border-2 border-primary-200 dark:border-primary-700 
+                shadow-sm hover:shadow-lg transition-all duration-300
+                hover:scale-105 hover:border-primary-400 dark:hover:border-primary-500">
+      <h3 class="text-4xl font-bold text-primary-600 dark:text-primary-400">
+        {{ stat.value }}
+      </h3>
+      <p class="mt-2 text-sm font-bold text-gray-800 dark:text-gray-300">
+        {{ stat.label }}
+      </p>
+    </div>
+  </div>
+
+  <!-- Section Title -->
+  <div class="flex items-center gap-4">
+    <div class="bg-primary-500 text-white p-3 rounded-xl shadow-lg">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+      </svg>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-white">
+        Professional Skills
+      </h2>
+      <p class="text-sm text-gray-700 dark:text-gray-400 font-semibold">
+        Core Technologies & Frameworks
+      </p>
+    </div>
+
+    <div class="flex-1 h-px bg-linear-to-r from-primary-400 to-transparent"></div>
+  </div>
+
+  <!-- Skills Grid -->
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+    @for (skill of professionalSkills; track $index) {
+      <div class="group bg-white dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-700 
+                  rounded-xl p-5 text-center transition-all duration-300
+                  hover:-translate-y-1 hover:border-primary-500 hover:shadow-lg hover:shadow-primary-500/20">
+        <div class="w-14 h-14 mx-auto mb-3 transition-transform duration-300 group-hover:scale-110" 
+             [innerHTML]="skill.icon">
+        </div>
+        <p class="text-sm font-bold text-gray-800 dark:text-gray-200">
+          {{ skill.name }}
+        </p>
+      </div>
+    }
+  </div>
+
+  <div class="flex items-center gap-4">
+    <div class="bg-primary-500 text-white p-3 rounded-xl shadow-lg">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round"  d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+      </svg>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-white">
+        Tools & Technologies
+      </h2>
+      <p class="text-sm text-gray-700 dark:text-gray-400 font-semibold">
+        Development Tools & Platforms
+      </p>
+    </div>
+
+    <div class="flex-1 h-px bg-linear-to-r from-primary-400 to-transparent"></div>
+  </div>
+
+  <!-- Tools Grid -->
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+    <div *ngFor="let tool of tools" 
+         class="group bg-white dark:bg-gray-900 border-2 border-gray-200 dark:border-gray-700 
+                rounded-xl p-5 text-center transition-all duration-300 
+                hover:-translate-y-1 hover:border-primary-500 hover:shadow-lg hover:shadow-primary-500/20">
+      <div class="w-14 h-14 mx-auto mb-3 transition-transform duration-300 group-hover:scale-110"
+           [innerHTML]="tool.icon"></div>
+      <p class="text-sm font-bold text-gray-800 dark:text-gray-200">
+        {{ tool.name }}
+      </p>
+    </div>
+  </div>
+
+</section>
